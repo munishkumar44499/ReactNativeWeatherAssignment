@@ -31,7 +31,7 @@ export const WeatherService = {
       console.error('Error reading from cache:', error);
     }
         console.log('Calling Weather API with:', data);
-        const response = await apiClient.get<WeatherResponseMain>(`/weather?lat=${data.latitude}&lon=${data.longitude}&appid=a48effed44a2f0f94324883871b7712d`);
+        const response = await apiClient.get<WeatherResponseMain>(`/weather?lat=${data.latitude}&lon=${data.longitude}&appid=cfaeb47961176c5f1881189c00923e92`);
         console.log('Weather API Response:', response.data.main.humidity);
         try {
             await Cache.saveData<WeatherResponse>("Weather", response.data.main);
